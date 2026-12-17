@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "motionblur",
+  "version": "${version}",
+  "name": "MotionBlur",
+  "description": "Автовыставление предметов на аукцион (клиентский мод). Автор: MotionBlur.",
+  "authors": ["MotionBlur"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.motionblur.MotionBlurClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
